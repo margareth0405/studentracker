@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "159095863217",
+    "project_id": "studentpasstracker-6eb2e",
+    "storage_bucket": "studentpasstracker-6eb2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:159095863217:android:f4b1a2a574948d3e17af90",
+        "android_client_info": {
+          "package_name": "com.example.myfirstapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1CatVkZlUhFfMO-p-BTaoFjVvszaTsO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
